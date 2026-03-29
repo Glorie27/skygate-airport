@@ -1,0 +1,22 @@
+{
+  "name": "skygate-airport-prototype",
+  "version": "1.0.0",
+  "description": "Professional airport travel booking website prototype - Student Project",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8080 -c-1",
+    "dev": "npx http-server -p 8080 -c-1 -o"
+  },
+  "keywords": [
+    "airport",
+    "travel",
+    "booking",
+    "prototype",
+    "responsive"
+  ],
+  "author": "Student Developer",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
